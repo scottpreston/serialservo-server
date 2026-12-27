@@ -1,5 +1,7 @@
 # serialservo-server
 
+> No longer maintained. Use serialservo.
+
 This module will provide a restful service endpoint to the serialservo module.
 
 ## Install
